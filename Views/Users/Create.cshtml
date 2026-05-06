@@ -1,0 +1,26 @@
+﻿@model User
+<p>Create a new user</p>
+
+<form method="post" action="/Users/Srore">
+        <div>
+    <label for="Name">Name:</label>
+    <input type="text"  name="Name" class="form-control" />
+    </div>
+
+    <div>
+        <label for="Email">Email:</label>
+        <input name="Email" class="form-control" />
+    </div>  
+    
+    <div>
+        <label for="Age">Age:</label>
+        <input name="Age" type="number" class="form-control" />
+    </div>   
+
+    <div>
+        <label for="Score">Score:</label>
+        <input name="Score" type="number" class="form-control" />
+
+        <button type="submit" class="btn btn-primary mt-2">Create</button>
+    </div>    
+</form> 
